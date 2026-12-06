@@ -9,6 +9,7 @@
   },
   "homepage": "https://spillmark.com/uses/amazon-ads-mcp",
   "repository": "https://github.com/burmanharry/spillmark-mcp",
+  "privacyPolicyUrl": "https://spillmark.com/privacy",
   "license": "MIT",
   "keywords": [
     "amazon",

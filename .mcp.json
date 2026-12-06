@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "spillmark": {
+      "type": "http",
       "url": "https://spillmark.com/mcp"
     }
   }

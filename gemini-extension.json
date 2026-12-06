@@ -4,6 +4,7 @@
   "description": "Free Amazon ads calculators, brand audit and supplement listing copy checks over MCP.",
   "mcpServers": {
     "spillmark": {
+      "type": "http",
       "url": "https://spillmark.com/mcp"
     }
   },
