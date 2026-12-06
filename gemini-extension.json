@@ -1,7 +1,7 @@
 {
   "name": "spillmark",
-  "version": "1.0.1",
-  "description": "Read-only Amazon seller profit, fee, ACoS, TACoS and holdout calculators over MCP. Ads API write tools are on the roadmap.",
+  "version": "1.0.2",
+  "description": "Free Amazon ads calculators, brand audit and supplement listing copy checks over MCP.",
   "mcpServers": {
     "spillmark": {
       "url": "https://spillmark.com/mcp"
