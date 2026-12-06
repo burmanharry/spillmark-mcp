@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "spillmark",
-  "version": "1.0.1",
-  "description": "Spillmark's MCP server at https://spillmark.com/mcp is read-only today. Public Amazon profit, referral/FBA fee, ACoS, TACoS, and geo-holdout calculators require no key. An optional sm_... brand key reads a brand's own profit and incrementality record. Amazon Ads API write tools are on the roadmap.",
+  "version": "1.0.2",
+  "description": "Spillmark's remote MCP server for Amazon brands. Free Amazon and Meta ads calculators, a storefront and listing audit, and supplement listing copy checks need no key. A brand key reads that brand's profit, lift and recommendations. Read-only over MCP today. Spillmark is done-for-you Amazon PPC management for supplement and food brands.",
   "author": {
     "name": "Harry Burman",
     "email": "harry@spillmark.com",
@@ -11,5 +11,16 @@
   "homepage": "https://spillmark.com/uses/amazon-ads-mcp",
   "repository": "https://github.com/burmanharry/spillmark-mcp",
   "license": "MIT",
-  "keywords": ["amazon", "amazon-ads", "fees", "acos", "tacos", "geo-holdout", "incrementality", "mcp"]
+  "keywords": [
+    "amazon",
+    "amazon-ads",
+    "amazon-ppc",
+    "fees",
+    "acos",
+    "tacos",
+    "geo-holdout",
+    "incrementality",
+    "supplements",
+    "mcp"
+  ]
 }
